@@ -23,16 +23,10 @@
       </b:if>
     </b:if>
   </b:if>
-  <link expr:href='data:blog.canonicalUrl' rel='canonical'/>
-  <meta content='index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1' name='robots'/>
-  <meta expr:content='data:view.title.escaped' property='og:title'/>
-  <meta expr:content='data:blog.canonicalUrl' property='og:url'/>
-  <meta content='website' property='og:type'/>
-  <meta content='Berkah Trans Magelang' property='og:site_name'/>
-  <b:if cond='data:view.isHomepage'>
-    <meta content='Rental mobil Magelang: Ayla, Agya, Brio, Calya, Avanza, Xenia, Innova, HiAce, dan bus pariwisata. Konsultasi melalui WhatsApp Berkah Trans.' property='og:description'/>
+  <b:if cond='data:view.isSearch or data:view.isArchive'>
+    <meta content='noindex,follow' name='robots'/>
   <b:else/>
-    <meta content='Informasi sewa kendaraan Berkah Trans Magelang. Hubungi kami untuk detail unit, rute, jadwal, dan pemesanan.' property='og:description'/>
+    <meta content='index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1' name='robots'/>
   </b:if>
   <meta content='summary_large_image' name='twitter:card'/>
   <b:include data='blog' name='all-head-content'/>
@@ -77,13 +71,42 @@
 .menu-toggle{color:#0057B8;border-color:#cfe1f6}
 @media(max-width:700px){.brand-logo{height:44px;max-width:165px}}
 
+
+/* BLOGGER CONTENT RENDERING — page & post body */
+.blog-area{padding:48px 0 72px}
+.blog-area>.container{max-width:1040px}
+.bt-single-content{width:100%;max-width:100%;min-width:0}
+.bt-entry{width:100%;min-width:0;margin:0 auto}
+.bt-entry-body{width:100%;min-width:0;color:#34465a;font-size:16px;line-height:1.85;overflow-wrap:anywhere}
+.bt-entry-body>*{max-width:100%}
+.bt-entry-body img{max-width:100%;height:auto;border-radius:16px}
+.bt-entry-body video,.bt-entry-body iframe{max-width:100%}
+.bt-entry-body iframe{width:100%;min-height:320px;border:0;border-radius:16px}
+.bt-entry-body h1,.bt-entry-body h2,.bt-entry-body h3,.bt-entry-body h4{color:#0057B8;line-height:1.3}
+.bt-entry-body h1{font:800 clamp(28px,4vw,40px)/1.2 Manrope,sans-serif}
+.bt-entry-body h2{font:800 clamp(24px,3.2vw,32px)/1.25 Manrope,sans-serif;margin:34px 0 14px}
+.bt-entry-body h3{font:800 20px/1.35 Manrope,sans-serif;margin:26px 0 10px}
+.bt-entry-body p{margin:0 0 16px}
+.bt-entry-body ul,.bt-entry-body ol{padding-left:24px;margin:12px 0 22px}
+.bt-entry-body li{margin:6px 0}
+.bt-entry-body blockquote{margin:22px 0;padding:16px 20px;border-left:4px solid #F5A623;background:#f2f7ff;border-radius:0 12px 12px 0}
+.bt-entry-body table{display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.bt-entry-body th,.bt-entry-body td{border:1px solid #dce8f6;padding:10px;text-align:left}
+.bt-entry-body a{color:#0057B8;text-decoration:underline;text-underline-offset:3px}
+.bt-entry-body .bt-innova{max-width:100%}
+@media(max-width:700px){
+  .blog-area{padding:30px 0 54px}
+  .bt-entry-body{font-size:15px;line-height:1.8}
+  .bt-entry-body iframe{min-height:240px}
+  .bt-entry-body h2{margin-top:28px}
+}
   ]]></b:skin>
   <script type='application/ld+json'><![CDATA[
 {
   "@context":"https://schema.org",
   "@type":"LocalBusiness",
   "name":"Berkah Trans",
-  "url":"https://www.berkahtransmagelang.my.id/",
+  "url":"https://berkahtransmagelang.blogspot.com/",
   "telephone":"+6282228026064",
   "description":"Berkah Trans menyediakan rental mobil dan kendaraan pariwisata dari Magelang, termasuk City Car, Avanza, Toyota Innova Reborn dan Zenix, Alphard, Toyota HiAce Premio, Isuzu Elf, Medium Bus, dan Jet Bus pariwisata. Hubungi penyedia untuk konfirmasi unit, harga, jadwal, dan ketentuan perjalanan.",
   "hasMap":"https://www.google.com/maps/search/?api=1&query=BERKAH+TRANS+Sewa+Mobil+Magelang",
@@ -92,6 +115,31 @@
   "knowsAbout":["Rental mobil Magelang","Sewa mobil harian Magelang","Sewa Toyota Innova Magelang","Sewa Toyota HiAce Magelang","Sewa bus pariwisata Magelang","Antar jemput bandara dari Magelang"]
 }
   ]]></script>
+
+  <b:if cond='data:blog.pageName == &quot;Sewa Innova Magelang&quot;'>
+    <script type='application/ld+json'><![CDATA[
+{
+  "@context":"https://schema.org",
+  "@type":"Service",
+  "name":"Sewa Toyota Innova Magelang",
+  "serviceType":"Rental Toyota Innova Reborn dan Innova Zenix",
+  "provider":{
+    "@type":"LocalBusiness",
+    "name":"Berkah Trans",
+    "url":"https://berkahtransmagelang.blogspot.com/",
+    "telephone":"+6282228026064"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Magelang"},
+    {"@type":"Place","name":"Borobudur"},
+    {"@type":"City","name":"Yogyakarta"},
+    {"@type":"City","name":"Semarang"}
+  ],
+  "url":"https://berkahtransmagelang.blogspot.com/p/sewa-innova-magelang.html",
+  "description":"Informasi layanan sewa Toyota Innova dari Magelang untuk perjalanan keluarga, wisata, dan bisnis. Tipe kendaraan, jadwal, rute, harga, serta ketersediaan dikonfirmasi sebelum pemesanan."
+}
+    ]]></script>
+  </b:if>
   <b:if cond='data:view.isHomepage'>
     <script type='application/ld+json'><![CDATA[
 {
@@ -217,12 +265,29 @@
     </main>
   <b:else/>
     <main>
-      <section class='page-title'><div class='container'><div class='breadcrumbs'><a expr:href='data:blog.homepageUrl'>Beranda</a> / Informasi Berkah Trans</div><h1><data:view.title/></h1></div></section>
+      <section class='page-title'><div class='container'><div class='breadcrumbs'><a expr:href='data:blog.homepageUrl'>Beranda</a> / <data:view.title/></div><h1><data:view.title/></h1></div></section>
       
     </main>
   </b:if>
 
-  <section class='blog-area'><div class='container'><b:if cond='data:view.isHomepage'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div></b:if><b:section id='blogcontent' name='Konten Blog' showaddelement='false'><b:widget id='Blog1' locked='true' title='Konten Berkah Trans' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
+  <section class='blog-area'><div class='container'><b:if cond='data:view.isHomepage'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div></b:if><b:section id='blogcontent' name='Konten Blog' showaddelement='false'><b:widget id='Blog1' locked='true' title='Konten Berkah Trans' type='Blog' visible='true'><b:includable id='main'>
+  <b:if cond='data:view.isPage or data:view.isPost'>
+    <div class='bt-single-content'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:view.isPost'>
+          <b:include data='post' name='postMetadataJSON'/>
+        </b:if>
+        <article class='bt-entry'>
+          <div class='post-body entry-content bt-entry-body'>
+            <data:post.body/>
+          </div>
+        </article>
+      </b:loop>
+    </div>
+  <b:else/>
+    <b:include name='super.main'/>
+  </b:if>
+</b:includable></b:widget></b:section></div></section>
 
   <footer class='site-footer'>
     <div class='container'>
