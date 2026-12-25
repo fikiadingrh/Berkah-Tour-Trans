@@ -142,13 +142,11 @@
   <b:else/>
     <main>
       <section class='page-title'><div class='container'><div class='breadcrumbs'><a expr:href='data:blog.homepageUrl'>Beranda</a> / Informasi Berkah Trans</div><h1><data:view.title/></h1></div></section>
-      <section class='blog-area'><div class='container'><b:section id='main' name='Konten Utama' showaddelement='false'><b:widget id='Blog1' locked='true' title='Konten' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
+      
     </main>
   </b:if>
 
-  <b:if cond='data:view.isHomepage'>
-    <section class='blog-area'><div class='container'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div><b:section id='homeposts' name='Artikel Terbaru' showaddelement='false'><b:widget id='Blog2' locked='true' title='Artikel Terbaru' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
-  </b:if>
+  <section class='blog-area'><div class='container'><b:if cond='data:view.isHomepage'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div></b:if><b:section id='blogcontent' name='Konten Blog' showaddelement='false'><b:widget id='Blog1' locked='true' title='Konten Berkah Trans' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
 
   <footer class='site-footer'>
     <div class='container'>
