@@ -59,6 +59,21 @@
   "knowsAbout":["Rental mobil Magelang","Sewa mobil harian Magelang","Sewa Toyota Innova Magelang","Sewa Toyota HiAce Magelang","Sewa bus pariwisata Magelang","Antar jemput bandara dari Magelang"]
 }
   ]]></script>
+  <b:if cond='data:view.isHomepage'>
+    <script type='application/ld+json'><![CDATA[
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Bagaimana cara memesan kendaraan di Berkah Trans?","acceptedAnswer":{"@type":"Answer","text":"Hubungi WhatsApp Berkah Trans, lalu sampaikan jenis kendaraan, tanggal penggunaan, tujuan, durasi, dan jumlah penumpang. Tim akan membantu mengonfirmasi ketersediaan serta penawaran."}},
+    {"@type":"Question","name":"Apakah Berkah Trans melayani sewa Innova di Magelang?","acceptedAnswer":{"@type":"Answer","text":"Berkah Trans menyediakan informasi layanan sewa Toyota Innova untuk kebutuhan perjalanan dari Magelang. Tanyakan tipe unit, jadwal, dan ketersediaannya melalui WhatsApp."}},
+    {"@type":"Question","name":"Apakah tersedia HiAce dan bus pariwisata?","acceptedAnswer":{"@type":"Answer","text":"Anda dapat mengonsultasikan kebutuhan HiAce, Elf, maupun bus pariwisata. Ketersediaan unit dan kapasitas perlu dikonfirmasi sebelum pemesanan."}},
+    {"@type":"Question","name":"Apakah harga sewa sudah termasuk sopir dan BBM?","acceptedAnswer":{"@type":"Answer","text":"Ketentuan harga dapat berbeda berdasarkan kendaraan, rute, durasi, dan layanan. Pastikan detail biaya, sopir, BBM, parkir, tol, serta akomodasi dikonfirmasi sebelum transaksi."}},
+    {"@type":"Question","name":"Apakah bisa melayani perjalanan luar kota?","acceptedAnswer":{"@type":"Answer","text":"Silakan kirimkan rute dan jadwal perjalanan melalui WhatsApp untuk mendapatkan konfirmasi layanan dan penawaran yang sesuai."}}
+  ]
+}
+    ]]></script>
+  </b:if>
 </head>
 <body>
   <header class='site-header'>
