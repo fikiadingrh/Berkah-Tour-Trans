@@ -147,7 +147,7 @@
   </b:if>
 
   <b:if cond='data:view.isHomepage'>
-    <section class='blog-area'><div class='container'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div><b:section id='homeposts' name='Artikel Terbaru' showaddelement='false'><b:widget id='Blog1' locked='true' title='Artikel Terbaru' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
+    <section class='blog-area'><div class='container'><div class='section-head'><div class='section-kicker'>Wawasan perjalanan</div><h2>Artikel &amp; Informasi Terbaru</h2><p>Tips perjalanan, panduan memilih kendaraan, dan informasi layanan Berkah Trans.</p></div><b:section id='homeposts' name='Artikel Terbaru' showaddelement='false'><b:widget id='Blog2' locked='true' title='Artikel Terbaru' type='Blog' visible='true'><b:includable id='main'><b:include name='super.main'/></b:includable></b:widget></b:section></div></section>
   </b:if>
 
   <footer class='site-footer'>
